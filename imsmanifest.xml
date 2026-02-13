@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6l8jTt3PTDJ" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Automatic course conslutant</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Automatic_course_conslutant_ORG">
+    <organization identifier="Automatic_course_conslutant_ORG">
+      <title>Automatic course conslutant</title>
+      <item identifier="Automatic_course_conslutant_SCO" isvisible="true" identifierref="__6l8jTt3PTDJ_RES">
+        <title>Automatic course conslutant</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6l8jTt3PTDJ_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="story_content/video_5j823JHdZ2B_22_48_1920x1080.mp4" />
+      <file href="mobile/poster_5s1kUxB9yG7_video_5j823JHdZ2B_22_48_1920x1080.jpg" />
+      <file href="mobile/609L2XytnsG_80.jpg" />
+      <file href="story_content/video_6ci8n5ITRt6_22_48_1920x1080.mp4" />
+      <file href="mobile/poster_5ape1oOP3cO_video_6ci8n5ITRt6_22_48_1920x1080.jpg" />
+      <file href="mobile/5d9R9q1Vlkm.png" />
+      <file href="mobile/5YtemnTTI6C.png" />
+      <file href="mobile/5oCTpilFzHN_80.jpg" />
+      <file href="mobile/64ao4QRiM0j.png" />
+      <file href="mobile/5igsu4XeVH2.png" />
+      <file href="mobile/6YfquTxxJsa.png" />
+      <file href="mobile/6Hofb6ZyWMj.png" />
+      <file href="mobile/5i7h7FZFTd2.png" />
+      <file href="story_content/5vHeoutcw3O_44100_48_0.mp3" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5fgm0rhDvUv.js" />
+      <file href="html5/data/js/5fWHiCXkL7f.js" />
+      <file href="html5/data/js/5jadpX3qlVu.js" />
+      <file href="html5/data/js/5mW8q0gwYGZ.js" />
+      <file href="html5/data/js/641KnregPIW.js" />
+      <file href="html5/data/js/66w8obVv6rV.js" />
+      <file href="html5/data/js/6h3iAWvudmJ.js" />
+      <file href="html5/data/js/6LcMvqEr7Ku.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
